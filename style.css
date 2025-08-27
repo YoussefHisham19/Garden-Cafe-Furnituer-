@@ -1,0 +1,36 @@
+body{
+    font-weight: 400;
+  font-style: normal;
+}
+nav{
+    display:flex ;
+    justify-content:center ;
+    height:5rem ;
+}
+nav h1{
+    font-family: "Pacifico", cursive;
+
+    text-align:center ;
+}
+#filterBtns{
+    display:flex ;
+    gap:1rem ;
+    justify-content:center ;
+}
+button{
+    height:3rem ;
+    width:8rem ;
+    border-radius:1rem ;
+    color: #9F6614 ;
+}
+#products {
+    margin-top:5rem ;
+    display:flex ;
+    flex-wrap:wrap ;
+    justify-content:center ;
+    gap: 1rem ;
+}
+div img {
+    height :10rem ;
+    width:10rem ;
+}
